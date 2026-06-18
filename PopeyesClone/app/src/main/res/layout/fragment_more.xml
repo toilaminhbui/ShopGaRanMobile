@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingBottom="30dp">
+
+        <!-- List Options -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Item 1: Account Info -->
+            <LinearLayout
+                android:id="@+id/more_item_account"
+                style="@style/MoreOptionItem">
+                <TextView
+                    style="@style/MoreOptionText"
+                    android:text="THÔNG TIN TÀI KHOẢN" />
+                <TextView
+                    style="@style/MoreOptionChevron"
+                    android:text=">" />
+            </LinearLayout>
+            <View style="@style/MoreOptionDivider" />
+
+            <!-- Item 2: E-Voucher -->
+            <LinearLayout
+                android:id="@+id/more_item_voucher"
+                style="@style/MoreOptionItem">
+                <TextView
+                    style="@style/MoreOptionText"
+                    android:text="E-VOUCHER" />
+                <TextView
+                    style="@style/MoreOptionChevron"
+                    android:text=">" />
+            </LinearLayout>
+            <View style="@style/MoreOptionDivider" />
+
+            <!-- Item 3: About Us -->
+            <LinearLayout
+                android:id="@+id/more_item_about"
+                style="@style/MoreOptionItem">
+                <TextView
+                    style="@style/MoreOptionText"
+                    android:text="VỀ CHÚNG TÔI" />
+                <TextView
+                    style="@style/MoreOptionChevron"
+                    android:text=">" />
+            </LinearLayout>
+            <View style="@style/MoreOptionDivider" />
+
+            <!-- Item 4: Store List -->
+            <LinearLayout
+                android:id="@+id/more_item_stores"
+                style="@style/MoreOptionItem">
+                <TextView
+                    style="@style/MoreOptionText"
+                    android:text="DANH SÁCH CỬA HÀNG" />
+                <TextView
+                    style="@style/MoreOptionChevron"
+                    android:text=">" />
+            </LinearLayout>
+            <View style="@style/MoreOptionDivider" />
+
+            <!-- Item 5: Support -->
+            <LinearLayout
+                android:id="@+id/more_item_support"
+                style="@style/MoreOptionItem">
+                <TextView
+                    style="@style/MoreOptionText"
+                    android:text="HỖ TRỢ" />
+                <TextView
+                    style="@style/MoreOptionChevron"
+                    android:text=">" />
+            </LinearLayout>
+            <View style="@style/MoreOptionDivider" />
+
+            <!-- Item 6: Policies -->
+            <LinearLayout
+                android:id="@+id/more_item_policies"
+                style="@style/MoreOptionItem">
+                <TextView
+                    style="@style/MoreOptionText"
+                    android:text="CHÍNH SÁCH" />
+                <TextView
+                    style="@style/MoreOptionChevron"
+                    android:text=">" />
+            </LinearLayout>
+            <View style="@style/MoreOptionDivider" />
+
+            <!-- Item 7: Logout/Login -->
+            <LinearLayout
+                android:id="@+id/more_item_auth"
+                style="@style/MoreOptionItem">
+                <TextView
+                    android:id="@+id/more_auth_text"
+                    style="@style/MoreOptionText"
+                    android:text="ĐĂNG XUẤT" />
+                <TextView
+                    style="@style/MoreOptionChevron"
+                    android:text=">" />
+            </LinearLayout>
+            <View style="@style/MoreOptionDivider" />
+
+        </LinearLayout>
+
+        <!-- Hotline support -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/stat_sys_phone_call"
+                app:tint="@color/popeyes_orange" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Hotline hỗ trợ đặt hàng"
+                android:textColor="@color/popeyes_orange"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="1900 6008"
+            android:textColor="@color/popeyes_orange"
+            android:textSize="36sp"
+            android:textStyle="bold" />
+
+        <!-- Mascot Chicken playing Saxophone -->
+
+        <!-- Social Media Links -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal"/>
+
+        <!-- Switch Language -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Switch to English"
+            android:textColor="#9E9E9E"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- MoIT Badge -->
+        <LinearLayout
+            android:layout_width="180dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_segment_container"
+            android:backgroundTint="#0284C7"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp">
+
+            <TextView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:background="@drawable/bg_logo_circle"
+                android:backgroundTint="@color/white"
+                android:gravity="center"
+                android:text="✓"
+                android:textColor="#0284C7"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="ĐÃ THÔNG BÁO\nBỘ CÔNG THƯƠNG"
+                android:textColor="@color/white"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

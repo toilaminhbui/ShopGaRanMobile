@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <action
+        android:id="@+id/action_global_cartFragment"
+        app:destination="@id/cartFragment" />
+
+    <action
+        android:id="@+id/action_global_addressFragment"
+        app:destination="@id/addressFragment" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.popeyesclone.HomeFragment"
+        android:label="Trang chủ">
+        <action
+            android:id="@+id/action_homeFragment_to_productDetailFragment"
+            app:destination="@id/productDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="com.example.popeyesclone.MenuFragment"
+        android:label="Thực đơn">
+        <action
+            android:id="@+id/action_menuFragment_to_productDetailFragment"
+            app:destination="@id/productDetailFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_productListFragment"
+            app:destination="@id/productListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/promotionFragment"
+        android:name="com.example.popeyesclone.PromotionFragment"
+        android:label="Khuyến mãi">
+        <action
+            android:id="@+id/action_promotionFragment_to_promotionDetailFragment"
+            app:destination="@id/promotionDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/orderFragment"
+        android:name="com.example.popeyesclone.OrderFragment"
+        android:label="Đơn hàng" />
+
+    <fragment
+        android:id="@+id/moreFragment"
+        android:name="com.example.popeyesclone.MoreFragment"
+        android:label="Xem thêm" />
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.popeyesclone.CartFragment"
+        android:label="Giỏ hàng" />
+
+    <fragment
+        android:id="@+id/productDetailFragment"
+        android:name="com.example.popeyesclone.ProductDetailFragment"
+        android:label="Chi tiết phần ăn" />
+
+    <fragment
+        android:id="@+id/productListFragment"
+        android:name="com.example.popeyesclone.ProductListFragment"
+        android:label="Danh sách sản phẩm" />
+
+    <fragment
+        android:id="@+id/promotionDetailFragment"
+        android:name="com.example.popeyesclone.PromotionDetailFragment"
+        android:label="Đặt món theo khuyến mãi">
+        <action
+            android:id="@+id/action_promotionDetailFragment_to_productDetailFragment"
+            app:destination="@id/productDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addressFragment"
+        android:name="com.example.popeyesclone.AddressFragment"
+        android:label="Địa chỉ nhận hàng" />
+
+    <fragment
+        android:id="@+id/paymentFragment"
+        android:name="com.example.popeyesclone.PaymentFragment"
+        android:label="Thanh toán đơn hàng">
+        <argument
+            android:name="order_id"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.popeyesclone.ProfileFragment"
+        android:label="Thông tin tài khoản" />
+
+    <fragment
+        android:id="@+id/voucherFragment"
+        android:name="com.example.popeyesclone.VoucherFragment"
+        android:label="E-Voucher" />
+
+    <fragment
+        android:id="@+id/storeFragment"
+        android:name="com.example.popeyesclone.StoreFragment"
+        android:label="Danh sách cửa hàng" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.popeyesclone.AboutFragment"
+        android:label="Về chúng tôi" />
+
+    <fragment
+        android:id="@+id/supportFragment"
+        android:name="com.example.popeyesclone.SupportFragment"
+        android:label="Hỗ trợ" />
+
+    <fragment
+        android:id="@+id/policiesFragment"
+        android:name="com.example.popeyesclone.PoliciesFragment"
+        android:label="Chính sách" />
+</navigation>
