@@ -15,8 +15,11 @@ import androidx.navigation.ui.NavigationUI;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.card.MaterialCardView;
 import androidx.annotation.NonNull;
-import com.example.popeyesclone.network.RetrofitClient;
+import com.example.popeyesclone.core.network.RetrofitClient;
 
+import com.example.popeyesclone.cart.CartManager;
+import com.example.popeyesclone.cart.CartResponse;
+import com.example.popeyesclone.core.session.UserSession;
 public class MainActivity extends AppCompatActivity implements CartManager.CartCountListener {
 
     private MaterialCardView floatingCartButton;
@@ -80,17 +83,17 @@ public class MainActivity extends AppCompatActivity implements CartManager.CartC
 
     private void loadCartFromServerIfLoggedIn() {
         if (UserSession.getInstance().isLoggedIn(this)) {
-            RetrofitClient.getApiService().getCart().enqueue(new retrofit2.Callback<com.example.popeyesclone.model.CartResponse>() {
+            RetrofitClient.getApiService().getCart().enqueue(new retrofit2.Callback<com.example.popeyesclone.cart.CartResponse>() {
                 @Override
-                public void onResponse(@NonNull retrofit2.Call<com.example.popeyesclone.model.CartResponse> call,
-                                       @NonNull retrofit2.Response<com.example.popeyesclone.model.CartResponse> response) {
+                public void onResponse(@NonNull retrofit2.Call<com.example.popeyesclone.cart.CartResponse> call,
+                                       @NonNull retrofit2.Response<com.example.popeyesclone.cart.CartResponse> response) {
                     if (response.isSuccessful() && response.body() != null && response.body().getData() != null) {
                         CartManager.getInstance().replaceWithServerCart(response.body().getData());
                     }
                 }
 
                 @Override
-                public void onFailure(@NonNull retrofit2.Call<com.example.popeyesclone.model.CartResponse> call, @NonNull Throwable t) {
+                public void onFailure(@NonNull retrofit2.Call<com.example.popeyesclone.cart.CartResponse> call, @NonNull Throwable t) {
                 }
             });
         }

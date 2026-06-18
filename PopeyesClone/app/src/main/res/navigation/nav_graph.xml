@@ -14,7 +14,7 @@
 
     <fragment
         android:id="@+id/homeFragment"
-        android:name="com.example.popeyesclone.HomeFragment"
+        android:name="com.example.popeyesclone.home.HomeFragment"
         android:label="Trang chủ">
         <action
             android:id="@+id/action_homeFragment_to_productDetailFragment"
@@ -23,7 +23,7 @@
 
     <fragment
         android:id="@+id/menuFragment"
-        android:name="com.example.popeyesclone.MenuFragment"
+        android:name="com.example.popeyesclone.menu.MenuFragment"
         android:label="Thực đơn">
         <action
             android:id="@+id/action_menuFragment_to_productDetailFragment"
@@ -35,7 +35,7 @@
 
     <fragment
         android:id="@+id/promotionFragment"
-        android:name="com.example.popeyesclone.PromotionFragment"
+        android:name="com.example.popeyesclone.promotion.PromotionFragment"
         android:label="Khuyến mãi">
         <action
             android:id="@+id/action_promotionFragment_to_promotionDetailFragment"
@@ -44,32 +44,32 @@
 
     <fragment
         android:id="@+id/orderFragment"
-        android:name="com.example.popeyesclone.OrderFragment"
+        android:name="com.example.popeyesclone.order.OrderFragment"
         android:label="Đơn hàng" />
 
     <fragment
         android:id="@+id/moreFragment"
-        android:name="com.example.popeyesclone.MoreFragment"
+        android:name="com.example.popeyesclone.more.MoreFragment"
         android:label="Xem thêm" />
 
     <fragment
         android:id="@+id/cartFragment"
-        android:name="com.example.popeyesclone.CartFragment"
+        android:name="com.example.popeyesclone.cart.CartFragment"
         android:label="Giỏ hàng" />
 
     <fragment
         android:id="@+id/productDetailFragment"
-        android:name="com.example.popeyesclone.ProductDetailFragment"
+        android:name="com.example.popeyesclone.menu.ProductDetailFragment"
         android:label="Chi tiết phần ăn" />
 
     <fragment
         android:id="@+id/productListFragment"
-        android:name="com.example.popeyesclone.ProductListFragment"
+        android:name="com.example.popeyesclone.menu.ProductListFragment"
         android:label="Danh sách sản phẩm" />
 
     <fragment
         android:id="@+id/promotionDetailFragment"
-        android:name="com.example.popeyesclone.PromotionDetailFragment"
+        android:name="com.example.popeyesclone.promotion.PromotionDetailFragment"
         android:label="Đặt món theo khuyến mãi">
         <action
             android:id="@+id/action_promotionDetailFragment_to_productDetailFragment"
@@ -78,12 +78,12 @@
 
     <fragment
         android:id="@+id/addressFragment"
-        android:name="com.example.popeyesclone.AddressFragment"
+        android:name="com.example.popeyesclone.address.AddressFragment"
         android:label="Địa chỉ nhận hàng" />
 
     <fragment
         android:id="@+id/paymentFragment"
-        android:name="com.example.popeyesclone.PaymentFragment"
+        android:name="com.example.popeyesclone.payment.PaymentFragment"
         android:label="Thanh toán đơn hàng">
         <argument
             android:name="order_id"
@@ -92,31 +92,31 @@
 
     <fragment
         android:id="@+id/profileFragment"
-        android:name="com.example.popeyesclone.ProfileFragment"
+        android:name="com.example.popeyesclone.profile.ProfileFragment"
         android:label="Thông tin tài khoản" />
 
     <fragment
         android:id="@+id/voucherFragment"
-        android:name="com.example.popeyesclone.VoucherFragment"
+        android:name="com.example.popeyesclone.voucher.VoucherFragment"
         android:label="E-Voucher" />
 
     <fragment
         android:id="@+id/storeFragment"
-        android:name="com.example.popeyesclone.StoreFragment"
+        android:name="com.example.popeyesclone.store.StoreFragment"
         android:label="Danh sách cửa hàng" />
 
     <fragment
         android:id="@+id/aboutFragment"
-        android:name="com.example.popeyesclone.AboutFragment"
+        android:name="com.example.popeyesclone.more.AboutFragment"
         android:label="Về chúng tôi" />
 
     <fragment
         android:id="@+id/supportFragment"
-        android:name="com.example.popeyesclone.SupportFragment"
+        android:name="com.example.popeyesclone.more.SupportFragment"
         android:label="Hỗ trợ" />
 
     <fragment
         android:id="@+id/policiesFragment"
-        android:name="com.example.popeyesclone.PoliciesFragment"
+        android:name="com.example.popeyesclone.more.PoliciesFragment"
         android:label="Chính sách" />
 </navigation>
